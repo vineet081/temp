@@ -26,9 +26,9 @@ public class BinarySearch {
             if(arr[mid] == target) {
                 return mid;
             }else if (arr[mid]> target){
-                s = mid - 1;
-            }else {
                 e = mid + 1;
+            }else {
+                s = mid - 1;
             }
         }
         return -1;
